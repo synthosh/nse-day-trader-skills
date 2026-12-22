@@ -3,11 +3,11 @@
   "description": "Portable skills for Indian market overview, NSE analysis, long-side trade planning, broker-neutral risk control, and manual order tickets.",
   "version": "0.4.0",
   "author": {
-    "name": "sanT-0",
-    "url": "https://github.com/sanT-0"
+    "name": "synthosh",
+    "url": "https://github.com/synthosh"
   },
-  "homepage": "https://github.com/sanT-0/nse-day-trader-skills",
-  "repository": "https://github.com/sanT-0/nse-day-trader-skills",
+  "homepage": "https://github.com/synthosh/nse-day-trader-skills",
+  "repository": "https://github.com/synthosh/nse-day-trader-skills",
   "license": "MIT",
   "keywords": [
     "claude-code",

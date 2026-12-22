@@ -4,7 +4,7 @@
   <img src="assets/nse-skills-logo.png" alt="NSE Skills — Indian Market Trading AI Skills" width="640">
 </p>
 
-[![tests](https://github.com/sanT-0/nse-day-trader-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/sanT-0/nse-day-trader-skills/actions/workflows/tests.yml)
+[![tests](https://github.com/synthosh/nse-day-trader-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/synthosh/nse-day-trader-skills/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 An open-source, platform-neutral toolkit for **Indian NSE market analysis,
@@ -52,7 +52,7 @@ configurable broker profiles, and Indian statutory charge estimates.
 ## Quick start — no AI application required
 
 ```bash
-git clone https://github.com/sanT-0/nse-day-trader-skills.git
+git clone https://github.com/synthosh/nse-day-trader-skills.git
 cd nse-day-trader-skills
 python scripts/run.py --list
 python scripts/run.py market
